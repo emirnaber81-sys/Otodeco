@@ -3,7 +3,6 @@
     "gd": {
         "win": "*",
         "android": "*",
-        "mac": "*"
     },
     "version": "v1.0.1",
     "id": "yourname.auto-decoration",
